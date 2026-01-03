@@ -1,0 +1,172 @@
+{
+  "products": [
+    {
+      "name": "Organic Tomato Basil Sauce",
+      "description": "Made with sun-ripened organic tomatoes and fresh basil. Perfect for pasta night!",
+      "price": 8.99,
+      "category": "Sauces",
+      "localImage": "/attached_assets/generated_images/Organic_pasta_sauce_product_794bc74f.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_pasta_sauce_product_794bc74f_fufb5w.png",
+      "badge": "Best Seller",
+      "featured": 1
+    },
+    {
+      "name": "Creamy Alfredo Sauce",
+      "description": "Rich and creamy sauce made with real cheese and organic cream. Kid-approved!",
+      "price": 9.99,
+      "category": "Sauces",
+      "localImage": "/attached_assets/generated_images/Organic_pasta_sauce_product_794bc74f.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_pasta_sauce_product_794bc74f_fufb5w.png",
+      "badge": "New",
+      "featured": 1
+    },
+    {
+      "name": "Fruit & Veggie Pouches - Mixed Berry",
+      "description": "Organic fruit and veggie blend in a convenient pouch. Perfect for on-the-go snacking!",
+      "price": 12.99,
+      "category": "Snacks",
+      "localImage": "/attached_assets/generated_images/Healthy_kids_snack_pouches_4f171a1d.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Healthy_kids_snack_pouches_4f171a1d_xurrfl.png",
+      "badge": "Best Seller",
+      "featured": 1
+    },
+    {
+      "name": "Fruit & Veggie Pouches - Tropical Mix",
+      "description": "Delicious tropical fruit blend with hidden veggies. No added sugar!",
+      "price": 12.99,
+      "category": "Snacks",
+      "localImage": "/attached_assets/generated_images/Healthy_kids_snack_pouches_4f171a1d.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Healthy_kids_snack_pouches_4f171a1d_xurrfl.png",
+      "badge": "Organic",
+      "featured": 1
+    },
+    {
+      "name": "Crunchy Veggie Chips",
+      "description": "Baked vegetable chips made from real carrots, beets, and sweet potatoes.",
+      "price": 5.99,
+      "category": "Snacks",
+      "localImage": "/attached_assets/generated_images/Healthy_kids_snack_pouches_4f171a1d.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Healthy_kids_snack_pouches_4f171a1d_xurrfl.png",
+
+      "badge": null,
+      "featured": 1
+    },
+    {
+      "name": "Organic Whole Wheat Pasta Shapes",
+      "description": "Fun-shaped whole wheat pasta that kids love. Made with organic grains.",
+      "price": 6.99,
+      "category": "Pasta",
+      "localImage": "/attached_assets/generated_images/Organic_whole_wheat_pasta_4b554d72.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443042/the%20crunch%20era/Organic_whole_wheat_pasta_4b554d72_t5q1hl.png",
+      "badge": "Best Seller",
+      "featured": 1
+    },
+    {
+      "name": "Veggie-Infused Rainbow Pasta",
+      "description": "Colorful pasta naturally colored with spinach, beets, and carrots.",
+      "price": 7.99,
+      "category": "Pasta",
+      "localImage": "/attached_assets/generated_images/Organic_whole_wheat_pasta_4b554d72.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443042/the%20crunch%20era/Organic_whole_wheat_pasta_4b554d72_t5q1hl.png",
+
+      "badge": "New",
+      "featured": 1
+    },
+    {
+      "name": "Organic Apple Juice",
+      "description": "100% organic apple juice with no added sugar. Just pure, delicious fruit!",
+      "price": 4.99,
+      "category": "Drinks",
+      "localImage": "/attached_assets/generated_images/Organic_fruit_juice_bottle_66e968ae.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_fruit_juice_bottle_66e968ae_e17kue.png",
+      "badge": "Organic",
+      "featured": 1
+    },
+    {
+      "name": "Mixed Berry Smoothie",
+      "description": "Nutrient-packed berry smoothie made with real fruit and yogurt.",
+      "price": 5.99,
+      "category": "Drinks",
+      "localImage": "/attached_assets/generated_images/Organic_fruit_juice_bottle_66e968ae.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_fruit_juice_bottle_66e968ae_e17kue.png",
+
+      "badge": null,
+      "featured": 0
+    },
+    {
+      "name": "Marinara Sauce with Hidden Veggies",
+      "description": "Classic marinara with pureed vegetables. Kids can't even tell!",
+      "price": 8.99,
+      "category": "Sauces",
+      "localImage": "/attached_assets/generated_images/Organic_pasta_sauce_product_794bc74f.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_pasta_sauce_product_794bc74f_fufb5w.png",
+      "badge": null,
+      "featured": 0
+    },
+    {
+      "name": "Cheese Sauce",
+      "description": "Creamy cheese sauce made with real cheddar. Perfect for mac and cheese!",
+      "price": 7.99,
+      "category": "Sauces",
+      "localImage": "/attached_assets/generated_images/Organic_pasta_sauce_product_794bc74f.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_pasta_sauce_product_794bc74f_fufb5w.png",
+      "badge": null,
+      "featured": 0
+    },
+    {
+      "name": "Fruit & Nut Trail Mix",
+      "description": "A perfect blend of dried fruits, nuts, and seeds. Great for lunchboxes!",
+      "price": 8.99,
+      "category": "Snacks",
+      "localImage": "/attached_assets/generated_images/Healthy_kids_snack_pouches_4f171a1d.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Healthy_kids_snack_pouches_4f171a1d_xurrfl.png",
+      "badge": null,
+      "featured": 0
+    },
+    {
+      "name": "Organic Granola Bars",
+      "description": "Chewy granola bars made with oats, honey, and real fruit.",
+      "price": 9.99,
+      "category": "Snacks",
+      "localImage": "/attached_assets/generated_images/Healthy_kids_snack_pouches_4f171a1d.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Healthy_kids_snack_pouches_4f171a1d_xurrfl.png",
+
+      "badge": "New",
+      "featured": 0
+    },
+    {
+      "name": "Brown Rice Pasta",
+      "description": "Gluten-free pasta made from organic brown rice. Tastes just like regular pasta!",
+      "price": 7.99,
+      "category": "Pasta",
+      "localImage": "/attached_assets/generated_images/Organic_whole_wheat_pasta_4b554d72.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443042/the%20crunch%20era/Organic_whole_wheat_pasta_4b554d72_t5q1hl.png",
+
+      "badge": null,
+      "featured": 0
+    },
+    {
+      "name": "Lentil Pasta Spirals",
+      "description": "High-protein pasta made from red lentils. Fun spiral shape!",
+      "price": 8.99,
+      "category": "Pasta",
+      "localImage": "/attached_assets/generated_images/Organic_whole_wheat_pasta_4b554d72.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443042/the%20crunch%20era/Organic_whole_wheat_pasta_4b554d72_t5q1hl.png",
+
+      "badge": "Organic",
+      "featured": 0
+    },
+    {
+      "name": "Tropical Fruit Juice",
+      "description": "A blend of mango, pineapple, and passion fruit. No added sugar!",
+      "price": 5.99,
+      "category": "Drinks",
+      "localImage": "/attached_assets/generated_images/Organic_fruit_juice_bottle_66e968ae.png",
+      "image": "https://res.cloudinary.com/daf7blofc/image/upload/v1767443041/the%20crunch%20era/Organic_fruit_juice_bottle_66e968ae_e17kue.png",
+      "badge": null,
+      "featured": 0
+    }
+  ],
+  "newsletters": [],
+  "contacts": []
+}
